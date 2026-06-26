@@ -1,5 +1,3 @@
-# Joining the TrueNorth testnet
-
 This is the operator runbook for testers who want to run a TrueNorth testnet4
 node. The testnet is reachable only via Tor; the seed node lives behind a
 hidden service, not a clearnet address.
