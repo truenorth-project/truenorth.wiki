@@ -1,3 +1,5 @@
+# TrueNorth Core
+
 A Canadian-themed cryptocurrency forked from Bitcoin Core, using **RandomX** (CPU-friendly, ASIC-resistant) proof-of-work and **LWMA-1** per-block difficulty adjustment.
 
 **Status**: Private testnet. Mainnet TBD. If you found this repo and want to test, open a GitHub Issue.
